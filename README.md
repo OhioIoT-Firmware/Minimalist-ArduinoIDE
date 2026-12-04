@@ -106,6 +106,10 @@ The library is laid out like this.
 examples/
     Basic/
         Basic.ino
+    Publish/
+        Publish.ino
+    Subscribe/
+        Subscribe.ino
 src/
     OhioIoT-Minimalist.h
     controller/
