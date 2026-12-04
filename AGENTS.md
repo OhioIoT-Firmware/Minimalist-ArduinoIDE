@@ -46,7 +46,7 @@ A user's own `.ino` lives in their sketch folder, not in this repo.  Read it aga
 - `+` or `#` in a publish topic.  Wildcards are for subscriptions only.
 - Real WiFi or MQTT credentials committed or pasted into a chat.  Use placeholders.
 - Hard-coding a device id.  The SDK makes one on first boot (8 lowercase letters and digits) and keeps it in NVS.
-- Using features this tier doesn't ship.  Minimalist has no message router, commands, clear_counters, restart route, heartbeat, OTA, provisioning, settings, power, counters, or flags.  The router features start in Scaler.  OTA, provisioning, settings, power, counters, and flags are Champion only.
+- Using features this tier doesn't ship.  Minimalist has no message router, commands, clear_counters, restart route, heartbeat, OTA, provisioning, settings, power, counters, or flags.  The router features and OTA start in Scaler.  Provisioning, settings, power, counters, and flags are Champion only.
 
 ## More
 
